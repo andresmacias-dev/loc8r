@@ -6,7 +6,7 @@ Andres's redesign gives the original fictional Starcups example a map-first
 interface with a compact place index, mineral-and-ink colors, acid-lime
 wayfinding, an animated route, and subtle pointer interactions.
 
-[Open the free live demo](https://grimsyntaxcloud.github.io/loc8r/)
+[Open the free live demo](https://andresmacias-dev.github.io/loc8r/)
 
 ## What works
 
